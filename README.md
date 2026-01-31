@@ -42,3 +42,8 @@ Folder:
 Folder:
 `scenarios/scenario_4_large_pr_cleanup/`
 
+### Scenario 6: Feature Toggle Strategy
+**Goal:** Merge incomplete features safely using feature flags.
+
+Folder:
+`scenarios/scenario_6_feature_toggle/`
