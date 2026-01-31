@@ -6,3 +6,7 @@ Then apply 18% tax
 
 FEATURE_RECOMMENDATION_ENABLED=false
 
+if FEATURE_RECOMMENDATION_ENABLED:
+  show recommendations (INCOMPLETE)
+
+
