@@ -35,3 +35,10 @@ Folder:
 
 Folder:
 `scenarios/scenario_3_hotfix_production/`
+
+### Scenario 4: Cleaning a Messy Pull Request
+**Goal:** Convert multiple messy commits into clean, review-friendly commits.
+
+Folder:
+`scenarios/scenario_4_large_pr_cleanup/`
+
