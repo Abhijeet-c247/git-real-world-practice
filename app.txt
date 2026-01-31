@@ -1,2 +1,4 @@
 Base App
 Auth feature implemented
+Price calculation:
+Apply 18% tax
