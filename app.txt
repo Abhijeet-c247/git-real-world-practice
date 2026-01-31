@@ -1,2 +1,1 @@
 Base App
-Auth feature implemented
