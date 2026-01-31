@@ -4,7 +4,10 @@ Price calculation:
 Apply 10% discount
 Then apply 18% tax
 
-FEATURE_RECOMMENDATION_ENABLED=false
+
+
+FEATURE_RECOMMENDATION_ENABLED=true
+
 
 if FEATURE_RECOMMENDATION_ENABLED:
   show recommendations (INCOMPLETE)
