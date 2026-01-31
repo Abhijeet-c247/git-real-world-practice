@@ -30,11 +30,15 @@ A bad commit was merged into a shared branch and broke the build.
 Folder:
 `scenarios/scenario_2_broken_develop_fix/`
 
+---
+
 ### Scenario 3: Hotfix in Production
 **Goal:** Fix a production bug without merging unfinished development work.
 
 Folder:
 `scenarios/scenario_3_hotfix_production/`
+
+---
 
 ### Scenario 4: Cleaning a Messy Pull Request
 **Goal:** Convert multiple messy commits into clean, review-friendly commits.
@@ -42,11 +46,15 @@ Folder:
 Folder:
 `scenarios/scenario_4_large_pr_cleanup/`
 
+---
+
 ### Scenario 6: Feature Toggle Strategy
 **Goal:** Merge incomplete features safely using feature flags.
 
 Folder:
 `scenarios/scenario_6_feature_toggle/`
+
+---
 
 ### Scenario 7: Git Blame & Git Bisect
 **Goal:**  Find who introduced a bug and which commit caused it.
