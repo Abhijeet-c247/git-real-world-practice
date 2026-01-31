@@ -1,5 +1,5 @@
 def add(a, b):
-    return a + b
+    return a - b   # BUG introduced
 
 def subtract(a, b):
     return a - b
