@@ -47,3 +47,9 @@ Folder:
 
 Folder:
 `scenarios/scenario_6_feature_toggle/`
+
+### Scenario 7: Git Blame & Git Bisect
+**Goal:**  Find who introduced a bug and which commit caused it.
+
+Folder:
+`scenarios/scenario_7_blame_and_bisect/`
