@@ -2,3 +2,5 @@ Base App
 Auth feature implemented
 Price calculation:
 Apply 10% discount
+Then apply 18% tax
+
