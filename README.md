@@ -23,7 +23,15 @@ Folder:
 ---
 
 ### Scenario 2: Broken Code in Develop Branch
-(Coming soon)
+
+A bad commit was merged into a shared branch and broke the build.
+
+
+Folder:
+`scenarios/scenario_2_broken_develop_fix/`
 
 ### Scenario 3: Hotfix in Production
-(Coming soon)
+**Goal:** Fix a production bug without merging unfinished development work.
+
+Folder:
+`scenarios/scenario_3_hotfix_production/`
